@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secretos y credenciales
+.env
+
+# Logs y backups de trabajo
+*.log
+*.bak-*
+
+# OS
+.DS_Store
